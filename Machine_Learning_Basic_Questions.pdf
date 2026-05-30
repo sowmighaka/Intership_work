@@ -1,0 +1,219 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2355 >>
+stream
+BT
+/F1 12 Tf
+50 760 Td
+16 TL
+(Basic Machine Learning Questions and Answers) Tj
+T*
+() Tj
+T*
+(Question 1: What is Machine Learning?) Tj
+T*
+(Answer: Machine Learning is a branch of Artificial Intelligence that allows computers to) Tj
+T*
+(learn patterns from data and make predictions or decisions without being explicitly) Tj
+T*
+(programmed for every rule.) Tj
+T*
+() Tj
+T*
+(Question 2: What are the main types of Machine Learning?) Tj
+T*
+(Answer: The main types are supervised learning, unsupervised learning, semi-supervised) Tj
+T*
+(learning, and reinforcement learning.) Tj
+T*
+() Tj
+T*
+(Question 3: What is supervised learning?) Tj
+T*
+(Answer: Supervised learning is a type of Machine Learning where the model is trained) Tj
+T*
+(using labeled data. The input data already has the correct output, so the model learns) Tj
+T*
+(the relationship between input and output.) Tj
+T*
+() Tj
+T*
+(Question 4: What is unsupervised learning?) Tj
+T*
+(Answer: Unsupervised learning is a type of Machine Learning where the model works with) Tj
+T*
+(unlabeled data and tries to find hidden patterns, groups, or structures in the data.) Tj
+T*
+() Tj
+T*
+(Question 5: What is reinforcement learning?) Tj
+T*
+(Answer: Reinforcement learning is a type of Machine Learning where an agent learns by) Tj
+T*
+(taking actions in an environment and receiving rewards or penalties.) Tj
+T*
+() Tj
+T*
+(Question 6: What is classification?) Tj
+T*
+(Answer: Classification is a supervised learning task where the model predicts a category) Tj
+T*
+(or class label. Examples include spam detection and disease prediction.) Tj
+T*
+() Tj
+T*
+(Question 7: What is regression?) Tj
+T*
+(Answer: Regression is a supervised learning task where the model predicts a continuous) Tj
+T*
+(numerical value. Examples include house price prediction and salary prediction.) Tj
+T*
+() Tj
+T*
+(Question 8: What is clustering?) Tj
+T*
+(Answer: Clustering is an unsupervised learning task where similar data points are) Tj
+T*
+(grouped together. A common example is customer segmentation.) Tj
+T*
+() Tj
+T*
+(Question 9: What is training data?) Tj
+T*
+(Answer: Training data is the dataset used to teach a Machine Learning model. The model) Tj
+T*
+(learns patterns from this data.) Tj
+T*
+() Tj
+T*
+(Question 10: What is testing data?) Tj
+T*
+(Answer: Testing data is separate data used to evaluate how well the trained model) Tj
+T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2212 >>
+stream
+BT
+/F1 12 Tf
+50 760 Td
+16 TL
+(performs on new, unseen examples.) Tj
+T*
+() Tj
+T*
+(Question 11: What is overfitting?) Tj
+T*
+(Answer: Overfitting happens when a model learns the training data too closely, including) Tj
+T*
+(noise and small details, so it performs poorly on new data.) Tj
+T*
+() Tj
+T*
+(Question 12: What is underfitting?) Tj
+T*
+(Answer: Underfitting happens when a model is too simple to learn the important patterns) Tj
+T*
+(in the data, so it performs poorly on both training and testing data.) Tj
+T*
+() Tj
+T*
+(Question 13: What is a feature?) Tj
+T*
+(Answer: A feature is an input variable used by a Machine Learning model. For example, in) Tj
+T*
+(house price prediction, area, number of rooms, and location can be features.) Tj
+T*
+() Tj
+T*
+(Question 14: What is a label?) Tj
+T*
+(Answer: A label is the target output that a supervised learning model tries to predict.) Tj
+T*
+(For example, in spam detection, the label can be spam or not spam.) Tj
+T*
+() Tj
+T*
+(Question 15: What is a model?) Tj
+T*
+(Answer: A model is the learned mathematical representation that maps input features to) Tj
+T*
+(predictions after training on data.) Tj
+T*
+() Tj
+T*
+(Question 16: What is accuracy?) Tj
+T*
+(Answer: Accuracy is a performance metric that measures the percentage of correct) Tj
+T*
+(predictions made by a classification model.) Tj
+T*
+() Tj
+T*
+(Question 17: What is precision?) Tj
+T*
+(Answer: Precision measures how many of the positive predictions made by the model are) Tj
+T*
+(actually correct.) Tj
+T*
+() Tj
+T*
+(Question 18: What is recall?) Tj
+T*
+(Answer: Recall measures how many actual positive cases were correctly identified by the) Tj
+T*
+(model.) Tj
+T*
+() Tj
+T*
+(Question 19: What is an algorithm in Machine Learning?) Tj
+T*
+(Answer: An algorithm is a method or procedure used to train a model. Examples include) Tj
+T*
+(Linear Regression, Decision Tree, Random Forest, K-Means, and Support Vector Machine.) Tj
+T*
+() Tj
+T*
+(Question 20: What is data preprocessing?) Tj
+T*
+(Answer: Data preprocessing is the process of cleaning and preparing raw data before) Tj
+T*
+(training a model. It can include handling missing values, encoding categories, scaling) Tj
+T*
+(values, and removing duplicates.) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000002723 00000 n 
+0000002849 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5112
+%%EOF
